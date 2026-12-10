@@ -53,9 +53,9 @@ function atualizarDadosMedicamento() {
         campoClasse.value = classe;
 
         const imagens = {
-            A2: "./_img/Notificacao_Rec_A_Amarela.png",
-            B1: "./_img/Notificacao_Rec_B_Azul.png",
-            C1: "./_img/Receita_Contr_Espl.png"
+            A2: "./img/Notificacao_Rec_A_Amarela.png",
+            B1: "./img/Notificacao_Rec_B_Azul.png",
+            C1: "./img/Receita_Contr_Espl.png"
         };
 
         imagem.onerror = function() {
