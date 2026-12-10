@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="_css/style.css">
+<script src="_js/script.js" defer></script>
+<title>Portaria 344</title>
+<style>
+</style>
+</head>
+<body>
+  <div class="page">
+    <!-- Cabeçalho Original -->
+    <header class="header">
+      <img src="_img/Image_0001.png">
+    </header>
+    <!-- Corpo do Documento -->
+    <main class="content">
+      <h1 class="doc-title">
+        Medicamento:<br><br>
+        <label for="menu"></label>
+            <select id="menu" name="menu" onchange="atualizarDadosMedicamento()">
+                <option value="opicao1" selected="selected"> </option>
+                <option value="opicao2">ÁCIDO VALPROICO 250MG CPD</option>
+                <option value="opicao3">ÁCIDO VALPROICO 500MG CPD</option>
+                <option value="opicao4">ÁCIDO VALPROICO 50MG/ML (250MG/5ML) SOLUÇÃO ORAL – FRASCO 100ML</option>
+                <option value="opicao5">AMITRIPTILINA 25MG CPD</option>
+                <option value="opicao6">AMITRIPTILINA 75MG CPD</option>
+                <option value="opicao7">BIPERIDENO 2MG CPD</option>
+                <option value="opicao8">BROMAZEPAM 3MG CPD</option>
+                <option value="opicao9">CARBAMAZEPINA 200MG CPD</option>
+                <option value="opicao10">CARBAMAZEPINA 20MG/ML SUSPENSÃO ORAL – FRASCO 100ML</option>
+                <option value="opicao11">CLOMIPRAMINA 25MG CPD</option>
+                <option value="opicao12">CLONAZEPAM 0,5MG CPD</option>
+                <option value="opicao13">CLONAZEPAM 2MG CPD</option>
+                <option value="opicao14">CLORPROMAZINA 100MG CPD</option>
+                <option value="opicao15">CLORPROMAZINA 25MG CPD</option>
+                <option value="opicao16">CLORPROMAZINA 40MG/ML SOLUÇÃO ORAL GOTAS – FRASCO 20ML</option>
+                <option value="opicao17">CODEÍNA, FOSFATO 30MG + PARACETAMOL 500MG CPD</option>
+                <option value="opicao18">DIAZEPAM 10MG CPD</option>
+                <option value="opicao19">DIAZEPAM 5MG CPD</option>
+                <option value="opicao20">DIVALPROATO DE SÓDIO 250MG CPD - LIBERAÇÃO PROLONGADA</option>
+                <option value="opicao21">DIVALPROATO DE SÓDIO 500MG CPD</option>
+                <option value="opicao22">FENITOÍNA 100MG CPD</option>
+                <option value="opicao23">FENOBARBITAL 100MG CPD</option>
+                <option value="opicao24">FENOBARBITAL 40MG/ML SOLUÇÃO ORAL GOTAS – FRASCO 20ML</option>
+                <option value="opicao25">FLUOXETINA 20MG CPS</option>
+                <option value="opicao26">HALOPERIDOL 1MG CPD</option>
+                <option value="opicao27">HALOPERIDOL 2MG/ML SOLUÇÃO ORAL GOTAS – FRASCO 20ML</option>
+                <option value="opicao28">HALOPERIDOL 5MG CPD</option>
+                <option value="opicao29">IMIPRAMINA 25MG CPD</option>
+                <option value="opicao30">LEVOMEPROMAZINA 100MG CPD</option>
+                <option value="opicao31">LEVOMEPROMAZINA 25MG CPD</option>
+                <option value="opicao32">LEVOMEPROMAZINA 40MG/ML SOLUÇÃO ORAL GOTAS – FRASCO 20ML</option>
+                <option value="opicao33">LÍTIO, CARBONATO 300MG CPD</option>
+                <option value="opicao34">NITRAZEPAM 5MG CPD</option>
+                <option value="opicao35">PERICIAZINA 40MG/ML (4%) SOLUÇÃO ORAL GOTAS – FRASCO 20ML</option>
+                <option value="opicao36">SERTRALINA 50MG CPD</option>
+                <option value="opicao37">TRAMADOL 50MG CPS</option>
+            </select>
+      </h1><br>
+        <p class="paragraph">
+
+    <span>Portaria:</span>
+    <input
+        class="editable-field"
+        type="text"
+        id="campoPortaria"
+        name="portaria"
+        readonly
+    >&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <span>Classe:</span>
+    <input
+        class="editable-field"
+        type="text"
+        id="campoClasse"
+        name="classe"
+        readonly
+    >
+</p>
+<div class="box-imagem-medicamento">
+    <img
+        id="imagemMedicamento"
+        src=""
+        alt="Imagem do grupo do medicamento"
+        style="display: none;"
+    >
+</div>
+<br><br><br>
+      <!--
+      <div class="form-body">
+        <p class="paragraph" >
+          <span >Portaria:&nbsp;,</span>
+          <input class="editable-field" name="portaria" size="20pt">
+          <span >Classe:&nbsp;,</span>
+          <input class="editable-field" name="portaria" size="20pt">
+        </p>
+        
+        <p class="paragraph" >
+          Apresentação da receita:
+        </p>
+        <label class="option-row">
+          <span class="paren-check">(<input type="checkbox" aria-label="Quebra ou avaria">)</span>
+          <span >Quebra ou avaria (apresentar caneta quebrada ou com defeito)</span>
+        </label>
+        <div  style="margin-bottom: 1mm;">
+          O motivo deve ser preenchido pelo próprio paciente ou seu responsável no campo abaixo:
+        </div>
+        <div class="ruled-lines">
+          <textarea
+              class="ruled-textarea"
+              rows="4"
+              aria-label="Descrição do motivo"
+          ></textarea>
+        </div>
+        <div class="line-row" style="margin-bottom: 7mm;">
+          <span >N&ordm; do Lote da Caneta Quebrada :</span>
+          <span class="editable-field field-lote"  aria-label="Número do lote da caneta quebrada"></span>
+        </div>
+        <label class="option-row">
+          <span class="paren-check">(<input type="checkbox" aria-label="Perda ou extravio">)</span>
+          <span >Perda ou extravio (cópia do boletim de ocorrência em anexo)</span>
+        </label>
+        <label class="option-row" style="margin-bottom: 7mm;">
+          <span class="paren-check">(<input type="checkbox" aria-label="Roubo ou furto">)</span>
+          <span >Roubo ou furto (cópia do boletim de ocorrência em anexo)</span>
+        </label>
+        <div  style="margin-bottom: 6mm;">
+          Declaro que as informações prestadas são verdadeiras.
+        </div>
+        -->
+        <!-- DATA AUTOMÁTICA -->
+        <br><br><br>
+        <!--
+        <div class="signature-block">
+          <div class="signature-line"  aria-label="Assinatura do paciente ou responsável"></div>
+          <div >Assinatura do paciente ou responsável</div>
+        </div>
+        <p class="cert-text" >
+          Certifico a verificação da Caneta Reutilizável marca Biopemm&reg; com avaria apresentada pelo paciente acima ou responsável, sendo feita a substituição por <span class="underline-word">nova caneta</span> e registro no Sistema SISS.
+        </p>
+        
+        <div class="line-row">
+          <span >Farmácia da UBS:</span>
+          <input type="text" id="rt" value="Pedro Izzo" placeholder="Digite a UBS" oninput="atualizarEtiquetas()">
+          <span class="editable-field field-grow"  aria-label="Farmácia da UBS"></span>
+        </div>-->
+        <!--
+        <div class="line-row">
+          <span >Assinatura do profissional da Farmácia:</span>
+          <span class="editable-field field-grow"  aria-label="Assinatura do profissional da Farmácia"></span>
+        </div></br>
+        <div class="archive-box" >
+          ARQUIVAR ESTE TERMO DE OCORRÊNCIA NA UNIDADE POR 12 MESES
+        </div>
+      </div>-->
+    </main>
+    <!-- Rodapé Original -->
+    <footer class="footer">
+        <div class="date-row">
+          <span >Barueri,</span>
+          <span class="editable-field field-dia"
+                id="dia-atual"
+                aria-label="Dia"></span>
+          <span >de</span>
+          <span class="editable-field field-mes"
+                id="mes-atual"
+                aria-label="Mês"></span>
+          <span >de</span>
+          <span class="editable-field field-ano"
+                id="ano-atual"
+                aria-label="Ano"></span>
+        </div>
+      <img src="_img/Image_0002.png">
+    </footer>
+  </div>
+</body>
+</html>
